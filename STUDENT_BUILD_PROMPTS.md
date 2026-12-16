@@ -19,6 +19,8 @@ cd agentic-customer-support-learning
 
 Replace the example URL with the URL shown for your fork or classroom repository. Then verify `git --version`.
 
+The `main` branch is protected. Work only on student branches; never commit or push directly to `main`. Open a pull request targeting `main`, request review from [@rachumallupavan0108](https://github.com/rachumallupavan0108), and wait for the repository owner to approve and merge it. Do not merge your own pull request.
+
 ### 2. Install only the local prerequisites
 
 Required before the starter prompts:
@@ -61,7 +63,7 @@ Then open <http://127.0.0.1:3001>. In macOS/Linux Terminal, use `PORT=3001 npm s
 
 ### 4. Set up your contribution workflow
 
-Create a separate branch for each milestone, review the diff, run tests, and submit a pull request from your fork/classroom repository. Example:
+Create a separate branch for each milestone, review the diff, run tests, and submit a pull request from your fork/classroom repository. Never push directly to `main`. The repository owner, [@rachumallupavan0108](https://github.com/rachumallupavan0108), must approve the pull request before it is merged; students must not merge their own pull requests. Example:
 
 ```powershell
 git switch -c student-username/milestone-0

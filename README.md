@@ -50,6 +50,20 @@ cd agentic-customer-support-learning
 
 If GitHub Classroom gave you a different URL, use that URL instead. On macOS/Linux, run the same commands in Terminal. If you only want to explore the project without submitting changes, you can clone the public repository directly.
 
+### Branch and approval policy
+
+The `main` branch is protected. Students must make changes on a separate branch and open a pull request; do not commit or push directly to `main`. Request review from the repository owner, [@rachumallupavan0108](https://github.com/rachumallupavan0108), and wait for approval before merging. Only the repository owner should merge student pull requests.
+
+```powershell
+git switch -c student-username/milestone-0
+# Make and test your changes, then:
+git add .
+git commit -m "Describe your change"
+git push -u origin student-username/milestone-0
+```
+
+Open a pull request from your branch to `main` and leave it unmerged until the owner approves. If you are working from a fork, push to your fork and create the pull request from that fork. The owner will review, approve, and merge it.
+
 Check the tools are installed:
 
 ```powershell
@@ -85,13 +99,13 @@ Then open <http://127.0.0.1:3001>. In macOS/Linux Terminal, use `PORT=3001 npm s
 ### Start learning safely
 
 1. Run the existing tests and app before making changes; record any errors.
-2. Create a branch in your fork for each milestone, for example:
+2. Create a branch in your fork for each milestone; never commit directly to `main`:
 
    ```powershell
    git switch -c student-username/milestone-0
    ```
 
-3. Use one prompt at a time from [STUDENT_BUILD_PROMPTS.md](./STUDENT_BUILD_PROMPTS.md). Review every change, run the relevant checks, and explain the result before opening a pull request.
+3. Use one prompt at a time from [STUDENT_BUILD_PROMPTS.md](./STUDENT_BUILD_PROMPTS.md). Review every change, run the relevant checks, and open a pull request. The repository owner must approve it; students must not merge their own pull requests.
 4. Use synthetic data only. Do not put credentials, real customer information, or private company content in prompts, commits, issues, or chat.
 5. Do not configure a model-provider key until the model integration milestone. Do not create cloud resources until the cloud milestone, cost review, and instructor approval.
 
